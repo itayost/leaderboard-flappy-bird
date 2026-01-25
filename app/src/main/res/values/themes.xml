@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FlappyBird" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF87CEEB</item>
+        <item name="android:navigationBarColor">#FF87CEEB</item>
+    </style>
+</resources>
